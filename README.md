@@ -1,0 +1,1 @@
+# finma_git_class_assignment_example
